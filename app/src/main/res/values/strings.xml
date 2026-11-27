@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Sheet Ledger</string>
+    <string name="connect_title">Connect Your Ledger</string>
+    <string name="connect_subtitle">Link your Google Apps Script Web App URL to sync live with the Ledger tab.</string>
+    <string name="exec_url_label">Apps Script Web App (/exec) URL</string>
+    <string name="exec_url_placeholder">https://script.google.com/macros/s/.../exec</string>
+    <string name="connect_button">Connect to Ledger</string>
+    <string name="setup_guide_button">Apps Script Setup Guide</string>
+    <string name="copy_script_button">Copy Code.gs</string>
+    <string name="add_record">Add Record</string>
+    <string name="edit_record">Edit Record</string>
+    <string name="mark_settled">Mark Settled</string>
+    <string name="search_placeholder">Search customer code or name…</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="refresh">Refresh</string>
+    <string name="show_settled">Show Settled</string>
+    <string name="net_balance">Net Balance</string>
+    <string name="receivables_cash">Receivables &amp; Cash</string>
+    <string name="payables">Payables</string>
+    <string name="empty_ledger_title">No ledger entries found</string>
+    <string name="empty_ledger_subtitle">Tap + Add Record to append a new row to your Google Sheet.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Sheet Ledger",
+  "description": "Mobile-first financial ledger connected to Google Sheets for tracking live Payables, Receivables, Cash balances, and Net Balance in BDT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
